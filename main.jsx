@@ -1,9 +1,9 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import App from './finvision.jsx'
+import FinVision from './finvision.jsx' // Changed App to FinVision
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <App />
+    <FinVision /> 
   </React.StrictMode>,
 )
